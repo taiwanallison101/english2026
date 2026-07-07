@@ -1,0 +1,8 @@
+/* 匯入 Tailwind CSS 的基本樣式 */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
